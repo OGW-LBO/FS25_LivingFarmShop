@@ -1,0 +1,8 @@
+# Textdateien liegen ueberall mit LF. Modelle, Bilder und die ZIP fasst Git nicht an.
+* text=auto eol=lf
+
+*.dds binary
+*.jpg binary
+*.zip binary
+*.i3d binary
+*.shapes binary

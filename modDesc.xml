@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>OGW</author>
+    <version>1.0.0.0</version>
+    <title>
+        <de>Hofladen</de>
+        <en>Farm Shop</en>
+        <fr>Magasin Fermier</fr>
+    </title>
+    <description>
+        <de><![CDATA[Ein kleiner Holzladen direkt am Hof: Kartoffeln aus der Kiste, Eier aus dem Regal, Äpfel auf der Theke. Was du dort anlieferst, verkauft sich über den Tag verteilt, und zwar 40 Prozent über dem Grundpreis.
+
+Kunden laufen noch keine herum. Wie das Geschäft läuft, siehst du trotzdem: Die Haufen in den Kisten werden kleiner, im Regal wird es nach und nach leerer.
+
+So gehst du vor:
+1. Den Hofladen im Bauen-Menü unter Verkaufsstellen kaufen und an einen Weg stellen.
+2. Ware rechts neben dem Häuschen auf der gelb-schwarz markierten Fläche abladen. Lose Ware einfach abkippen, Paletten und volle Obstkisten auf der Fläche absetzen.
+3. Abwarten. Geöffnet ist von 8 bis 19 Uhr, jede Stunde geht etwas weg, mal mehr, mal weniger. Bei Regen kommen weniger Leute, im Sommer mehr, im Winter ist es ruhig.
+4. Das Geld kommt stündlich aufs Hofkonto. Am Tresen zeigt eine Infotafel, was heute verkauft wurde, was noch im Laden liegt und was es gerade bringt.
+
+Waren aus deinen Produktionen kommen auf Wunsch von allein:
+1. Im Produktionsmenü die Produktion auswählen, zum Beispiel Mosterei oder Bäckerei.
+2. Das fertige Produkt auf Verteilen stellen.
+3. Jede volle Stunde holt der Laden es ab, bis er voll ist. Produktionen, die es als Rohstoff brauchen, sind vorher dran. Der Transport kostet so viel wie sonst beim Verteilen.
+
+Alles, was nicht auf Verteilen steht, bleibt in der Produktion.
+
+Der Laden nimmt Kartoffeln, Möhren, Pastinaken, Rote Bete, Trauben, Erdbeeren, Tomaten, Salat, Frühlingszwiebeln, Knoblauch, grüne Bohnen, Eier, Honig, Zucker, Flaschenmilch, Käse, Butter, Brot, Kuchen, eingemachtes Gemüse, Bohnen im Glas und Saft. Mit der Obstplantage kommen Äpfel, Kirschen, Birnen, Pflaumen und Quitten dazu, lose oder in der vollen Obstkiste. Säfte und Marmeladen aus diesem Obst nimmt der Laden ebenfalls, sobald es sie im Spiel gibt. Die leere Kiste bleibt stehen.
+
+Bis zu sechs Waren verkaufen sich mit vollem Tempo. Liegen mehr im Laden, teilen sie sich die Kundschaft: Der Umsatz steigt weiter, jede einzelne Ware geht aber langsamer weg.
+
+Von jeder Ware passen 4.000 Liter in den Laden. Im Mehrspieler liefert nur der Hof, dem der Laden gehört.
+
+Aktuelle Fassung und Fehlermeldungen: github.com/OGW-LBO/FS25_LivingFarmShop]]></de>
+        <en><![CDATA[Sell your own produce right at the farm gate. The shop is a small timber hut with a counter, a sloping shelf, two crate stands and an old hand cart, and whatever you bring in sells for 40 percent above the base price.
+
+No customers walk around yet, but the shop shows how business goes. Heaps in the crates shrink, and the boxes on the shelf disappear one by one.
+
+How to use it
+1. Buy the Farm Shop in the construction menu under selling points and put it next to a road or track.
+2. Unload on the striped area to the right of the hut. Tip loose produce, set pallets and full fruit bins down on the area.
+3. Between 8:00 and 19:00 part of the stock sells every hour, some hours more than others. Rain keeps people at home, summer brings more of them, winter is quiet.
+4. The money goes to your farm every hour. Walk up to the counter to see today's takings, the stock and the current price.
+
+Let your productions supply the shop
+1. Open the production menu and pick a production, the bakery for example.
+2. Switch the finished product to distributing.
+3. At the top of every hour the shop fetches what it has room for. Productions that need the product are served first, and the usual cost of distributing applies.
+
+Products with any other setting stay where they were made.
+
+Taken are potatoes, carrots, parsnips, beetroot, grapes, strawberries, tomatoes, lettuce, spring onions, garlic, green beans, eggs, honey, sugar, bottled milk, cheese, butter, bread, cake, preserved vegetables, jarred beans and juice. If you play with the Fruit Orchard mod, apples, cherries, pears, plums and quinces go in as well, loose or in a full fruit bin. Juices and jams made from these fruits are welcome too once your game has them. The empty bin is left standing.
+
+Six different products sell at full speed. Stock more and they compete for the same customers, so takings still grow while each product moves more slowly.
+
+Room for 4,000 liters of each product. In multiplayer only the farm that owns the shop can deliver.
+
+Latest version and bug reports: github.com/OGW-LBO/FS25_LivingFarmShop]]></en>
+        <fr><![CDATA[Une petite cabane en bois pour vendre vos produits sur place. Comptoir, étagère inclinée, deux présentoirs à cagettes et vieille charrette à bras : tout ce que vous y déposez part au fil de la journée, 40 % au-dessus du prix de base.
+
+Pas encore de clients en vue, mais la boutique montre ce qui reste. Les tas baissent dans les cagettes, les cartons quittent l'étagère un à un.
+
+Utilisation
+1. Achetez le magasin dans le menu de construction, rubrique points de vente, et posez-le au bord d'un chemin.
+2. Déchargez sur la zone rayée jaune et noir, à droite de la cabane. Le vrac se verse, les palettes et les caisses de fruits pleines se posent sur la zone.
+3. Ouvert de 8 h à 19 h. Chaque heure, une partie du stock se vend, parfois plus, parfois moins. Moins de monde sous la pluie, davantage en été, calme en hiver.
+4. L'argent arrive chaque heure sur le compte de la ferme. Au comptoir, un panneau affiche les ventes du jour, le stock et le prix actuel.
+
+Approvisionnement par vos productions
+1. Dans le menu des productions, choisissez une production, par exemple la boulangerie.
+2. Passez le produit fini en mode distribution.
+3. À chaque heure pleine, le magasin vient le chercher tant qu'il a de la place. Les productions qui en ont besoin passent avant, et le transport coûte autant qu'une distribution ordinaire.
+
+Un produit réglé autrement reste dans sa production.
+
+Le magasin prend pommes de terre, carottes, panais, betteraves rouges, raisin, fraises, tomates, salade, ciboules, ail, haricots verts, œufs, miel, sucre, lait en bouteille, fromage, beurre, pain, gâteau, conserves de légumes, haricots en bocal et jus. Avec le mod Verger s'ajoutent pommes, cerises, poires, prunes et coings, en vrac ou en caisse pleine. Les jus et confitures de ces fruits sont acceptés aussi, dès qu'ils existent dans la partie. La caisse vide reste sur place.
+
+Jusqu'à six produits se vendent à plein rythme. Au-delà, ils se partagent la clientèle : la recette monte encore, mais chaque produit part moins vite.
+
+4 000 litres par produit. En multijoueur, seule la ferme propriétaire peut livrer.
+
+Version actuelle et signalement de bugs : github.com/OGW-LBO/FS25_LivingFarmShop]]></fr>
+    </description>
+    <iconFilename>icon_farmShop.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FarmShopGoods.lua"/>
+        <sourceFile filename="scripts/FarmShopSales.lua"/>
+        <sourceFile filename="scripts/FarmShopDelivery.lua"/>
+        <sourceFile filename="scripts/FarmShopDisplay.lua"/>
+        <sourceFile filename="scripts/FarmShopInfo.lua"/>
+    </extraSourceFiles>
+
+    <placeableSpecializations>
+        <specialization name="farmShop" className="PlaceableFarmShop" filename="scripts/PlaceableFarmShop.lua"/>
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <type name="farmShop" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="infoTrigger"/>
+            <specialization name="farmShop"/>
+        </type>
+    </placeableTypes>
+
+    <storeItems>
+        <storeItem xmlFilename="placeables/farmShop/farmShop.xml"/>
+    </storeItems>
+
+    <helpLines>
+        <category title="$l10n_farmShop_help_category">
+            <page id="farmShop_shop" title="$l10n_farmShop_help_page" iconSliceId="basicEconomy_makingMoney">
+                <paragraph>
+                    <title text="$l10n_farmShop_help_deliverTitle"/>
+                    <text text="$l10n_farmShop_help_deliverText"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_farmShop_help_supplyTitle"/>
+                    <text text="$l10n_farmShop_help_supplyText"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_farmShop_help_salesTitle"/>
+                    <text text="$l10n_farmShop_help_salesText"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_farmShop_help_goodsTitle"/>
+                    <text text="$l10n_farmShop_help_goodsText"/>
+                </paragraph>
+            </page>
+        </category>
+    </helpLines>
+
+    <l10n>
+        <text name="farmShop_storeName">
+            <de>Hofladen</de>
+            <en>Farm Shop</en>
+            <fr>Magasin fermier</fr>
+        </text>
+        <text name="farmShop_function">
+            <de>Verkauft eigene Hofprodukte 40 % über dem Grundpreis</de>
+            <en>Sells your own farm produce at 40 % above the base price</en>
+            <fr>Vend les produits de la ferme 40 % au-dessus du prix de base</fr>
+        </text>
+        <text name="farmShop_info_hours">
+            <de>Öffnungszeiten</de>
+            <en>Opening hours</en>
+            <fr>Horaires</fr>
+        </text>
+        <text name="farmShop_info_open">
+            <de>geöffnet (%d bis %d Uhr)</de>
+            <en>open (%d:00 to %d:00)</en>
+            <fr>ouvert (%d h à %d h)</fr>
+        </text>
+        <text name="farmShop_info_closed">
+            <de>geschlossen (%d bis %d Uhr)</de>
+            <en>closed (%d:00 to %d:00)</en>
+            <fr>fermé (%d h à %d h)</fr>
+        </text>
+        <text name="farmShop_info_soldToday">
+            <de>Heute verkauft</de>
+            <en>Sold today</en>
+            <fr>Vendu aujourd'hui</fr>
+        </text>
+        <text name="farmShop_info_soldText">
+            <de>%s für %s</de>
+            <en>%s for %s</en>
+            <fr>%s pour %s</fr>
+        </text>
+        <text name="farmShop_info_stock">
+            <de>Im Laden</de>
+            <en>In stock</en>
+            <fr>En rayon</fr>
+        </text>
+        <text name="farmShop_info_empty">
+            <de>leer</de>
+            <en>empty</en>
+            <fr>vide</fr>
+        </text>
+        <text name="farmShop_info_level">
+            <de>%s (%s je 1000 l)</de>
+            <en>%s (%s per 1000 l)</en>
+            <fr>%s (%s les 1000 l)</fr>
+        </text>
+        <text name="farmShop_info_more">
+            <de>Weitere Waren</de>
+            <en>More products</en>
+            <fr>Autres produits</fr>
+        </text>
+        <text name="farmShop_help_category">
+            <de>Hofladen</de>
+            <en>Farm Shop</en>
+            <fr>Magasin fermier</fr>
+        </text>
+        <text name="farmShop_help_page">
+            <de>Verkaufen am Hof</de>
+            <en>Selling at the farm</en>
+            <fr>Vendre à la ferme</fr>
+        </text>
+        <text name="farmShop_help_deliverTitle">
+            <de>Ware anliefern</de>
+            <en>Bringing goods in</en>
+            <fr>Livrer la marchandise</fr>
+        </text>
+        <text name="farmShop_help_deliverText">
+            <de>Abgeladen wird rechts neben dem Häuschen auf der gelb-schwarz markierten Fläche. Lose Ware kippst du ab, Paletten und volle Obstkisten setzt du dort ab. Von jeder Ware passen 4.000 Liter in den Laden, was nicht mehr passt, bleibt auf dem Anhänger oder der Palette. Liefern kann nur der Hof, dem der Laden gehört.</de>
+            <en>Unload on the striped area to the right of the hut. Tip loose goods, set pallets and full fruit bins down on it. The shop holds 4,000 liters of each product, anything beyond that stays on the trailer or pallet. Only the farm that owns the shop can deliver.</en>
+            <fr>Déchargez sur la zone rayée jaune et noir à droite de la cabane : le vrac se verse, les palettes et caisses pleines se posent. 4 000 litres par produit au maximum, le surplus reste sur la remorque ou la palette. Seule la ferme propriétaire peut livrer.</fr>
+        </text>
+        <text name="farmShop_help_supplyTitle">
+            <de>Aus Produktionen beliefern lassen</de>
+            <en>Supply from your productions</en>
+            <fr>Livraison par vos productions</fr>
+        </text>
+        <text name="farmShop_help_supplyText">
+            <de>Stell ein fertiges Produkt im Produktionsmenü auf Verteilen, dann holt der Laden es jede volle Stunde selbst ab, solange er Platz hat. Produktionen, die es als Rohstoff brauchen, werden vorher beliefert. Der Transport kostet so viel wie beim Verteilen zwischen Produktionen. Was nicht auf Verteilen steht, bleibt in der Produktion, fertige Paletten auch. Hat dein Hof mehrere Läden, teilen sie sich die Ware.</de>
+            <en>Switch a finished product to distributing in the production menu and the shop fetches it at the top of every hour, as long as there is room. Productions that use the product as an ingredient are served first. Transport costs the same as distributing between productions. Products with any other setting stay in the production, and so do pallets that are already standing outside. Several shops on one farm share the goods.</en>
+            <fr>Dans le menu des productions, passez un produit fini en mode distribution : le magasin vient le chercher à chaque heure pleine, tant qu'il reste de la place. Les productions qui l'utilisent comme ingrédient sont servies avant. Le transport coûte autant qu'entre deux productions. Un produit réglé autrement reste dans sa production, tout comme les palettes déjà sorties. Plusieurs magasins d'une même ferme se partagent la marchandise.</fr>
+        </text>
+        <text name="farmShop_help_salesTitle">
+            <de>Verkauf und Geld</de>
+            <en>Sales and money</en>
+            <fr>Ventes et argent</fr>
+        </text>
+        <text name="farmShop_help_salesText">
+            <de>Geöffnet ist von 8 bis 19 Uhr. Jede Stunde wird ein Teil verkauft, mal mehr, mal weniger, bei Regen deutlich weniger. Ab der siebten Ware teilen sich alle Waren die Kundschaft, jede geht dann etwas langsamer weg. Der Preis liegt 40 % über dem Grundpreis der Ware und folgt der Jahreszeit wie überall. Das Geld kommt stündlich aufs Hofkonto. Die Infotafel am Tresen zeigt den Tagesumsatz, den Bestand und den aktuellen Preis.</de>
+            <en>The shop is open from 8:00 to 19:00. Every hour some of the stock sells, more in some hours than in others, and much less when it rains. With more than six products in stock they share the customers and each one sells a little slower. You get 40 % above the base price, which follows the season like at any other selling point. The money is paid every hour. The sign at the counter shows today's takings, the stock and the current price.</en>
+            <fr>Ouvert de 8 h à 19 h. Chaque heure, une partie du stock se vend, plus ou moins selon l'heure et nettement moins sous la pluie. Au-delà de six produits, ils se partagent les clients et chacun part un peu moins vite. Le prix dépasse de 40 % le prix de base et suit la saison. L'argent arrive chaque heure. Le panneau du comptoir affiche les ventes du jour, le stock et le prix actuel.</fr>
+        </text>
+        <text name="farmShop_help_goodsTitle">
+            <de>Was der Laden nimmt</de>
+            <en>What the shop takes</en>
+            <fr>Produits acceptés</fr>
+        </text>
+        <text name="farmShop_help_goodsText">
+            <de>Kartoffeln, Möhren, Pastinaken, Rote Bete, Trauben, Erdbeeren, Tomaten, Salat, Frühlingszwiebeln, Knoblauch und grüne Bohnen, dazu Eier, Honig, Zucker, Milch, Käse, Butter, Brot, Kuchen, Eingemachtes und Saft. Getreide, Futter, Zuckerrüben und anderes Gemüse wie Spinat oder Erbsen gehören nicht in den Hofladen. Mit der Obstplantage kommen Äpfel, Kirschen, Birnen, Pflaumen und Quitten dazu, außerdem Saft und Marmelade daraus, sobald es sie im Spiel gibt.</de>
+            <en>Potatoes, carrots, parsnips, beetroot, grapes, strawberries, tomatoes, lettuce, spring onions, garlic and green beans, plus eggs, honey, sugar, milk, cheese, butter, bread, cake, preserves and juice. Grain, feed, sugar beet and other vegetables such as spinach or peas are not farm shop goods. With the Fruit Orchard mod, apples, cherries, pears, plums and quinces are taken as well, and so are their juices and jams once your game has them.</en>
+            <fr>Pommes de terre, carottes, panais, betteraves rouges, raisin, fraises, tomates, salade, ciboules, ail et haricots verts, ainsi qu'œufs, miel, sucre, lait, fromage, beurre, pain, gâteau, conserves et jus. Céréales, fourrage, betteraves sucrières et autres légumes comme les épinards ou les pois n'ont pas leur place ici. Avec le mod Verger : pommes, cerises, poires, prunes et coings, ainsi que leurs jus et confitures s'ils existent dans la partie.</fr>
+        </text>
+    </l10n>
+</modDesc>

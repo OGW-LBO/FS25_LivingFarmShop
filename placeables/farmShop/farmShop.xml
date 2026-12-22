@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="farmShop">
+    <storeData>
+        <name>$l10n_farmShop_storeName</name>
+        <functions>
+            <function>$l10n_farmShop_function</function>
+        </functions>
+        <image>textures/store_farmShop.png</image>
+        <price>12000</price>
+        <dailyUpkeep>20</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>sellingPoints</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>sellingPoints</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/farmShop/farmShop.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01"/>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01" groundType="gravel"/>
+        </levelAreas>
+        <paintAreas>
+            <paintArea startNode="paintAreaStart01" widthNode="paintAreaWidth01" heightNode="paintAreaHeight01" groundType="gravel"/>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01"/>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01"/>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01"/>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker"/>
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true"/>
+        <triggerMarker node="warningStripes01"/>
+    </triggerMarkers>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/placeables/brandless/decoration/benches/woodenBank.i3d" node="0|2" linkNode="bench" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/placeables/brandless/decoration/wagons/farmWagonOld.i3d" node="0|2" linkNode="cartModel" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/residentialLight05.i3d" node="0" linkNode="lantern" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/flowerPotsLarge.i3d" node="4" linkNode="flowerBox" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/flowerPotsLarge.i3d" node="0" linkNode="flowerPot" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/boots.i3d" node="0" linkNode="boots" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/mailbox02.i3d" node="0|0" linkNode="cashBox" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapAS/textures/props/baskets/basket01.i3d" node="0|0" linkNode="basket" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/woodenLadder.i3d" node="0" linkNode="ladder" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/cartWheel.i3d" node="0" linkNode="cartWheel" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/goatMilkCanPallet/goatMilkCanPallet.i3d" node="0|2" linkNode="milkCans" position="0.403 -0.145 0.203" rotation="0 0 0">
+            <objectChange node="0|2|2" visibilityActive="false"/>
+            <objectChange node="0|2|3" visibilityActive="false"/>
+            <objectChange node="0|2|4" visibilityActive="false"/>
+            <objectChange node="0|2|5" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/maps/mapAS/textures/props/wateringCan.i3d" node="0" linkNode="wateringCan" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/firewood.i3d" node="0" linkNode="firewood" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/residentialLight03.i3d" node="0" linkNode="roomLamp" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/wallShelf.i3d" node="0|0" linkNode="wallBoard" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapAS/textures/props/baskets/basket01.i3d" node="0|0" linkNode="boardBasket" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapAS/textures/props/kimchiPots/kimchiPots01.i3d" node="0|0" linkNode="boardCrock" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/maps/mapEU/textures/props/flowerPotsLarge.i3d" node="3" linkNode="boardFlowers" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/lettuceBoxPallet/lettuceBoxPallet.i3d" node="0|1" linkNode="itemsLettuce01" position="-0.298 -0.145 -0.201" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+            <objectChange node="0|1|8" visibilityActive="false"/>
+            <objectChange node="0|1|9" visibilityActive="false"/>
+            <objectChange node="0|1|10" visibilityActive="false"/>
+            <objectChange node="0|1|11" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/springOnionBoxPallet/springOnionBoxPallet.i3d" node="0|2|0|0" linkNode="itemsSpringOnion01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/springOnionBoxPallet/springOnionBoxPallet.i3d" node="0|2|0|0" linkNode="itemsSpringOnion02" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/garlicBoxPallet/garlicBoxPallet.i3d" node="0|1|0|0" linkNode="itemsGarlic01" position="0 0 0" rotation="0 -90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/garlicBoxPallet/garlicBoxPallet.i3d" node="0|1|0|0" linkNode="itemsGarlic02" position="0 0 0" rotation="0 -90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.i3d" node="0|1|0|0" linkNode="itemsBread01" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.i3d" node="0|1|0|0" linkNode="itemsBread02" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.i3d" node="0|1|0|0" linkNode="itemsBread03" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/grapeJuicePallet/grapeJuicePallet.i3d" node="0|1|0" linkNode="itemsGrapejuice01" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/sugarPallet/sugarBoxPallet.i3d" node="0|2|0|0" linkNode="itemsSugar01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/cheesePallet/cheesePallet.i3d" node="0|1" linkNode="itemsCheese01" position="0 -0.145 0" rotation="0 90 0">
+            <objectChange node="0|1|0" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+            <objectChange node="0|1|8" visibilityActive="false"/>
+            <objectChange node="0|1|1|0|0" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/cheesePallet/cheesePallet.i3d" node="0|1" linkNode="itemsCheese02" position="0 -0.145 0" rotation="0 90 0">
+            <objectChange node="0|1|0" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+            <objectChange node="0|1|8" visibilityActive="false"/>
+            <objectChange node="0|1|1|0|0" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/cakePallet/cakePallet.i3d" node="0|1|0|0" linkNode="itemsCake01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/cakePallet/cakePallet.i3d" node="0|1|0|0" linkNode="itemsCake02" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/butterBoxPallet/butterBoxPallet.i3d" node="0|1" linkNode="itemsButter01" position="0.304 -0.146 0.197" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+            <objectChange node="0|1|8" visibilityActive="false"/>
+            <objectChange node="0|1|9" visibilityActive="false"/>
+            <objectChange node="0|1|10" visibilityActive="false"/>
+            <objectChange node="0|1|11" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/jarredGreenBeansPallet/jarredGreenBeansPallet.i3d" node="0|2|0|0" linkNode="itemsJarredGreenbean01" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/jarredGreenBeansPallet/jarredGreenBeansPallet.i3d" node="0|2|0|0" linkNode="itemsJarredGreenbean02" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/jarredGreenBeansPallet/jarredGreenBeansPallet.i3d" node="0|2|0|0" linkNode="itemsJarredGreenbean03" position="0 0 0" rotation="0 90 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/preservedFoodCarrotsPallet/preservedFoodCarrotsPallet.i3d" node="0|0|0" linkNode="itemsPreservedcarrots01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/preservedFoodParsnipPallet/preservedFoodParsnipPallet.i3d" node="0|0|0" linkNode="itemsPreservedparsnip01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/preservedFoodBeetRootPallet/preservedFoodBeetRootPallet.i3d" node="0|0|0" linkNode="itemsPreservedbeetroot01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/milkBottlesBoxPallet/milkBottlesBoxPallet.i3d" node="0|2|0|0" linkNode="itemsMilkBottled01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/milkBottlesBoxPallet/milkBottlesBoxPallet.i3d" node="0|2|0|0" linkNode="itemsMilkBottled02" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/honeyBoxPallet/honeyBoxPallet.i3d" node="0|1|0|0" linkNode="itemsHoney01" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/honeyBoxPallet/honeyBoxPallet.i3d" node="0|1|0|0" linkNode="itemsHoney02" position="0 0 0" rotation="0 0 0"/>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/eggBoxPallet/eggBoxPallet.i3d" node="0|1" linkNode="itemsEgg01" position="-0.438 -0.145 -0.195" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/eggBoxPallet/eggBoxPallet.i3d" node="0|1" linkNode="itemsEgg02" position="-0.438 -0.145 -0.195" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/eggBoxPallet/eggBoxPallet.i3d" node="0|1" linkNode="itemsEgg03" position="-0.438 -0.145 -0.195" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/tomatoesBoxPallet/tomatoesBoxPallet.i3d" node="0|1" linkNode="itemsTomato01" position="0.453 -0.145 0.197" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+        <dynamicallyLoadedPart filename="$data/objects/pallets/strawberriesBoxPallet/strawberriesBoxPallet.i3d" node="0|1" linkNode="itemsStrawberry01" position="-0.45 -0.148 -0.204" rotation="0 0 0">
+            <objectChange node="0|1|1" visibilityActive="false"/>
+            <objectChange node="0|1|2" visibilityActive="false"/>
+            <objectChange node="0|1|3" visibilityActive="false"/>
+            <objectChange node="0|1|4" visibilityActive="false"/>
+            <objectChange node="0|1|5" visibilityActive="false"/>
+            <objectChange node="0|1|6" visibilityActive="false"/>
+            <objectChange node="0|1|7" visibilityActive="false"/>
+            <objectChange node="0|1|8" visibilityActive="false"/>
+            <objectChange node="0|1|9" visibilityActive="false"/>
+            <objectChange node="0|1|10" visibilityActive="false"/>
+            <objectChange node="0|1|11" visibilityActive="false"/>
+            <objectChange node="0|1|12" visibilityActive="false"/>
+            <objectChange node="0|1|13" visibilityActive="false"/>
+            <objectChange node="0|1|14" visibilityActive="false"/>
+            <objectChange node="0|1|15" visibilityActive="false"/>
+        </dynamicallyLoadedPart>
+    </dynamicallyLoadedParts>
+
+    <farmShop capacityPerFillType="4000">
+        <unloadingStation hideFromPricesMenu="true" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypeCategories="FARMSHOP_GOODS"/>
+            <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypeCategories="FARMSHOP_GOODS"/>
+        </unloadingStation>
+        <storage fillTypeCategories="FARMSHOP_GOODS" capacity="4000" isExtension="false">
+            <fillPlane fillType="POTATO" node="heapPotato" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="GRAPE" node="heapGrape" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="APPLE" node="heapApple" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="PEAR" node="heapPear" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="PLUM" node="heapPlum" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="CHERRY" node="heapCherry" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="QUINCE" node="heapQuince" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="CARROT" node="heapCarrot" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="PARSNIP" node="heapParsnip" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="BEETROOT" node="heapBeetroot" minY="0.05" maxY="0.17" changeVisibility="true"/>
+            <fillPlane fillType="GREENBEAN" node="heapGreenbean" minY="0.05" maxY="0.17" changeVisibility="true"/>
+        </storage>
+        <display>
+            <item fillType="LETTUCE" node="itemsLettuce"/>
+            <item fillType="SPRING_ONION" node="itemsSpringOnion"/>
+            <item fillType="GARLIC" node="itemsGarlic"/>
+            <item fillType="BREAD" node="itemsBread"/>
+            <item fillType="GRAPEJUICE" node="itemsGrapejuice"/>
+            <item fillType="SUGAR" node="itemsSugar"/>
+            <item fillType="CHEESE" node="itemsCheese"/>
+            <item fillType="CAKE" node="itemsCake"/>
+            <item fillType="BUTTER" node="itemsButter"/>
+            <item fillType="JARRED_GREENBEAN" node="itemsJarredGreenbean"/>
+            <item fillType="PRESERVEDCARROTS" node="itemsPreservedcarrots"/>
+            <item fillType="PRESERVEDPARSNIP" node="itemsPreservedparsnip"/>
+            <item fillType="PRESERVEDBEETROOT" node="itemsPreservedbeetroot"/>
+            <item fillType="MILK_BOTTLED" node="itemsMilkBottled"/>
+            <item fillType="APPLEJAM" node="itemsApplejam"/>
+            <item fillType="PEARJAM" node="itemsPearjam"/>
+            <item fillType="QUINCEJAM" node="itemsQuincejam"/>
+            <item fillType="CHERRYJAM" node="itemsCherryjam"/>
+            <item fillType="PLUMJAM" node="itemsPlumjam"/>
+            <item fillType="HONEY" node="itemsHoney"/>
+            <item fillType="EGG" node="itemsEgg"/>
+            <item fillType="APPLEJUICE" node="itemsApplejuice"/>
+            <item fillType="PEARJUICE" node="itemsPearjuice"/>
+            <item fillType="QUINCEJUICE" node="itemsQuincejuice"/>
+            <item fillType="CHERRYJUICE" node="itemsCherryjuice"/>
+            <item fillType="PLUMJUICE" node="itemsPlumjuice"/>
+            <item fillType="TOMATO" node="itemsTomato"/>
+            <item fillType="STRAWBERRY" node="itemsStrawberry"/>
+        </display>
+    </farmShop>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0"/>
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0"/>
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1"/>
+        <i3dMapping id="levelAreaStart01" node="0>1|0"/>
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0"/>
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1"/>
+        <i3dMapping id="paintAreaStart01" node="0>2|0"/>
+        <i3dMapping id="paintAreaWidth01" node="0>2|0|0"/>
+        <i3dMapping id="paintAreaHeight01" node="0>2|0|1"/>
+        <i3dMapping id="indoorAreaStart01" node="0>3|0"/>
+        <i3dMapping id="indoorAreaWidth01" node="0>3|0|0"/>
+        <i3dMapping id="indoorAreaHeight01" node="0>3|0|1"/>
+        <i3dMapping id="testAreaStart01" node="0>4|0"/>
+        <i3dMapping id="testAreaEnd01" node="0>4|0|0"/>
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>5|0"/>
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>5|0|0"/>
+        <i3dMapping id="exactFillRootNode" node="0>6|0"/>
+        <i3dMapping id="palletTrigger" node="0>6|1"/>
+        <i3dMapping id="unloadTriggerMarker" node="0>6|2"/>
+        <i3dMapping id="unloadTriggerAINode" node="0>6|3"/>
+        <i3dMapping id="warningStripes01" node="0>6|4"/>
+        <i3dMapping id="infoTrigger" node="0>7"/>
+        <i3dMapping id="bench" node="0>8|2"/>
+        <i3dMapping id="cartModel" node="0>8|3|0"/>
+        <i3dMapping id="heapPotato" node="0>8|3|2|1"/>
+        <i3dMapping id="heapGrape" node="0>8|3|3|1"/>
+        <i3dMapping id="cashBox" node="0>8|4|0|0"/>
+        <i3dMapping id="roomLamp" node="0>8|4|0|1"/>
+        <i3dMapping id="wallBoard" node="0>8|4|0|2"/>
+        <i3dMapping id="boardBasket" node="0>8|4|0|3"/>
+        <i3dMapping id="boardCrock" node="0>8|4|0|4"/>
+        <i3dMapping id="boardFlowers" node="0>8|4|0|5"/>
+        <i3dMapping id="lantern" node="0>8|4|1"/>
+        <i3dMapping id="flowerBox" node="0>8|4|2"/>
+        <i3dMapping id="flowerPot" node="0>8|4|3"/>
+        <i3dMapping id="boots" node="0>8|4|4"/>
+        <i3dMapping id="basket" node="0>8|4|5"/>
+        <i3dMapping id="ladder" node="0>8|4|6|0"/>
+        <i3dMapping id="cartWheel" node="0>8|4|7|0"/>
+        <i3dMapping id="milkCans" node="0>8|4|8"/>
+        <i3dMapping id="wateringCan" node="0>8|4|9"/>
+        <i3dMapping id="firewood" node="0>8|4|10"/>
+        <i3dMapping id="heapApple" node="0>8|5|0|1"/>
+        <i3dMapping id="heapPear" node="0>8|5|1|1"/>
+        <i3dMapping id="heapPlum" node="0>8|5|2|1"/>
+        <i3dMapping id="heapCherry" node="0>8|5|3|1"/>
+        <i3dMapping id="heapQuince" node="0>8|5|4|1"/>
+        <i3dMapping id="heapCarrot" node="0>8|5|5|0|1"/>
+        <i3dMapping id="heapParsnip" node="0>8|5|5|1|1"/>
+        <i3dMapping id="heapBeetroot" node="0>8|5|5|2|1"/>
+        <i3dMapping id="itemsLettuce" node="0>8|5|5|3"/>
+        <i3dMapping id="itemsLettuce01" node="0>8|5|5|3|0"/>
+        <i3dMapping id="heapGreenbean" node="0>8|5|6|0|1"/>
+        <i3dMapping id="itemsSpringOnion" node="0>8|5|6|1"/>
+        <i3dMapping id="itemsSpringOnion01" node="0>8|5|6|1|0"/>
+        <i3dMapping id="itemsSpringOnion02" node="0>8|5|6|1|1"/>
+        <i3dMapping id="itemsGarlic" node="0>8|5|6|2"/>
+        <i3dMapping id="itemsGarlic01" node="0>8|5|6|2|0"/>
+        <i3dMapping id="itemsGarlic02" node="0>8|5|6|2|1"/>
+        <i3dMapping id="itemsBread" node="0>8|6|0"/>
+        <i3dMapping id="itemsBread01" node="0>8|6|0|0"/>
+        <i3dMapping id="itemsBread02" node="0>8|6|0|1"/>
+        <i3dMapping id="itemsBread03" node="0>8|6|0|2"/>
+        <i3dMapping id="itemsGrapejuice" node="0>8|6|1"/>
+        <i3dMapping id="itemsGrapejuice01" node="0>8|6|1|0"/>
+        <i3dMapping id="itemsSugar" node="0>8|6|2"/>
+        <i3dMapping id="itemsSugar01" node="0>8|6|2|0"/>
+        <i3dMapping id="itemsCheese" node="0>8|6|3"/>
+        <i3dMapping id="itemsCheese01" node="0>8|6|3|0"/>
+        <i3dMapping id="itemsCheese02" node="0>8|6|3|1"/>
+        <i3dMapping id="itemsCake" node="0>8|6|4"/>
+        <i3dMapping id="itemsCake01" node="0>8|6|4|0"/>
+        <i3dMapping id="itemsCake02" node="0>8|6|4|1"/>
+        <i3dMapping id="itemsButter" node="0>8|6|5"/>
+        <i3dMapping id="itemsButter01" node="0>8|6|5|0"/>
+        <i3dMapping id="itemsJarredGreenbean" node="0>8|6|6"/>
+        <i3dMapping id="itemsJarredGreenbean01" node="0>8|6|6|0"/>
+        <i3dMapping id="itemsJarredGreenbean02" node="0>8|6|6|1"/>
+        <i3dMapping id="itemsJarredGreenbean03" node="0>8|6|6|2"/>
+        <i3dMapping id="itemsPreservedcarrots" node="0>8|6|7"/>
+        <i3dMapping id="itemsPreservedcarrots01" node="0>8|6|7|0"/>
+        <i3dMapping id="itemsPreservedparsnip" node="0>8|6|8"/>
+        <i3dMapping id="itemsPreservedparsnip01" node="0>8|6|8|0"/>
+        <i3dMapping id="itemsPreservedbeetroot" node="0>8|6|9"/>
+        <i3dMapping id="itemsPreservedbeetroot01" node="0>8|6|9|0"/>
+        <i3dMapping id="itemsMilkBottled" node="0>8|6|10"/>
+        <i3dMapping id="itemsMilkBottled01" node="0>8|6|10|0"/>
+        <i3dMapping id="itemsMilkBottled02" node="0>8|6|10|1"/>
+        <i3dMapping id="itemsApplejam" node="0>8|6|11"/>
+        <i3dMapping id="itemsApplejam01" node="0>8|6|11|0"/>
+        <i3dMapping id="itemsPearjam" node="0>8|6|12"/>
+        <i3dMapping id="itemsPearjam01" node="0>8|6|12|0"/>
+        <i3dMapping id="itemsQuincejam" node="0>8|6|13"/>
+        <i3dMapping id="itemsQuincejam01" node="0>8|6|13|0"/>
+        <i3dMapping id="itemsCherryjam" node="0>8|6|14"/>
+        <i3dMapping id="itemsCherryjam01" node="0>8|6|14|0"/>
+        <i3dMapping id="itemsPlumjam" node="0>8|6|15"/>
+        <i3dMapping id="itemsPlumjam01" node="0>8|6|15|0"/>
+        <i3dMapping id="itemsHoney" node="0>8|6|16"/>
+        <i3dMapping id="itemsHoney01" node="0>8|6|16|0"/>
+        <i3dMapping id="itemsHoney02" node="0>8|6|16|1"/>
+        <i3dMapping id="itemsEgg" node="0>8|6|17"/>
+        <i3dMapping id="itemsEgg01" node="0>8|6|17|0"/>
+        <i3dMapping id="itemsEgg02" node="0>8|6|17|1"/>
+        <i3dMapping id="itemsEgg03" node="0>8|6|17|2"/>
+        <i3dMapping id="itemsApplejuice" node="0>8|6|18"/>
+        <i3dMapping id="itemsApplejuice01" node="0>8|6|18|0"/>
+        <i3dMapping id="itemsPearjuice" node="0>8|6|19"/>
+        <i3dMapping id="itemsPearjuice01" node="0>8|6|19|0"/>
+        <i3dMapping id="itemsQuincejuice" node="0>8|6|20"/>
+        <i3dMapping id="itemsQuincejuice01" node="0>8|6|20|0"/>
+        <i3dMapping id="itemsCherryjuice" node="0>8|6|21"/>
+        <i3dMapping id="itemsCherryjuice01" node="0>8|6|21|0"/>
+        <i3dMapping id="itemsPlumjuice" node="0>8|6|22"/>
+        <i3dMapping id="itemsPlumjuice01" node="0>8|6|22|0"/>
+        <i3dMapping id="itemsTomato" node="0>8|6|23"/>
+        <i3dMapping id="itemsTomato01" node="0>8|6|23|0"/>
+        <i3dMapping id="itemsStrawberry" node="0>8|6|24"/>
+        <i3dMapping id="itemsStrawberry01" node="0>8|6|24|0"/>
+    </i3dMappings>
+</placeable>
