@@ -2,6 +2,8 @@
 
 Ein kleiner Holzladen, der verkauft, was dein Hof hergibt: Kartoffeln aus der Kiste, Eier aus dem Regal, Äpfel vom Tresen. Jede Stunde geht etwas weg, und zwar 40 Prozent über dem Grundpreis. Was noch da ist, siehst du schon im Vorbeifahren. Die Haufen in den Kisten werden kleiner, im Regal wird es nach und nach leerer.
 
+Das **Spielhandbuch** erklärt alles Schritt für Schritt mit Bildern und Tabellen: [im Browser ansehen](docs/handbuch/Hofladen_Spielhandbuch.pdf) oder [als PDF herunterladen](https://github.com/OGW-LBO/FS25_LivingFarmShop/raw/main/docs/handbuch/Hofladen_Spielhandbuch.pdf). In der heruntergeladenen Datei lässt sich das Inhaltsverzeichnis anklicken.
+
 ![Der Hofladen im Sommer](docs/bilder/01_hofladen.jpg)
 
 | | |
@@ -61,6 +63,8 @@ Alle Rechte vorbehalten, Einzelheiten in LICENSE.txt. Der Quelltext liegt offen,
 # Farm Shop
 
 A small timber hut that sells your own produce right at the farm gate. Whatever you bring in goes over the counter bit by bit, every hour between 8:00 and 19:00, for 40 percent above the base price. You can tell how business is going just by looking at it: heaps shrink, boxes disappear from the shelf.
+
+The **handbook** explains everything step by step with pictures and tables, in German only: [view it in the browser](docs/handbuch/Hofladen_Spielhandbuch.pdf) or [download the PDF](https://github.com/OGW-LBO/FS25_LivingFarmShop/raw/main/docs/handbuch/Hofladen_Spielhandbuch.pdf).
 
 ## Running the shop
 
